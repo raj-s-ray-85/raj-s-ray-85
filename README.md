@@ -6,6 +6,35 @@ make starts as a question I couldn't answer with a slide.
 
 Here's what I've been working on lately.
 
+## Center Stage
+
+A tool that replaces the slide deck with a custom, branded site for each customer
+meeting.
+
+I fill out a short intake about the customer, and Center Stage builds a site that
+looks and sounds like them: their colors, fonts, logos, photos and real figures
+pulled from their own sources. Every block of content uses a reusable template
+that restyles itself around the brand. I can drag things around, edit text in
+place, and bring in slides I already have. There's a presenter view for the live
+conversation and an optional microsite tab for the customer. Each customer site is
+published on its own, behind a password.
+
+The part I care most about is trust. Every figure needs a source, logos are never
+redrawn, and nothing is made up. The other part is the team. One master improves,
+and every customer site can pick up those improvements with a single command
+without losing its own content, so quality stays consistent from one SE to the
+next.
+
+The goal was to make every customer meeting feel like it was built for that
+customer, without the days of manual formatting that usually takes, so more time
+goes to the story and the conversation.
+
+![The Center Stage Studio intake, where a new presentation starts with the customer, their website and the kind of meeting](assets/center-stage.jpg)
+
+**How I built it:** in Cursor, with the master and the customer sites kept
+separate so I could keep improving the master without touching what a customer
+site already says.
+
 ## Account planning assistant
 
 A tool that sits on top of an existing book of customer data and turns it into a

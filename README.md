@@ -2,7 +2,7 @@
 
 I'm a Solution Engineer at Salesforce, and I build almost everything in Cursor.
 I tend to learn a product by building something real with it, so most of what I
-make starts as a question I couldn't answer with a slide.
+make starts as a question about what is possible.
 
 Here's what I've been working on lately.
 
